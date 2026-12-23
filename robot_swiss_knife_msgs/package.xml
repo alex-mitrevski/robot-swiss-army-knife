@@ -7,6 +7,8 @@
   <maintainer email="alemitr@chalmers.se">Alex Mitrevski</maintainer>
   <license>Apache-2.0</license>
 
+  <depend>builtin_interfaces</depend>
+  <depend>std_msgs</depend>
   <depend>action_msgs</depend>
   <depend>sensor_msgs</depend>
   <depend>geometry_msgs</depend>
